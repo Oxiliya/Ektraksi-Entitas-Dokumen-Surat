@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+.venv*/
+
+# Folder New folder di dalam folder dataset
+dataset/New folder/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Checkpoint model & output training
+layoutlmv3-bio-model*/

@@ -1,0 +1,65 @@
+# --- PyTorch + CUDA 12.6 ---
+# Catatan: Install ini menggunakan --extra-index-url (lihat petunjuk di bawah)
+torch==2.13.0+cu126
+torchaudio==2.11.0+cu126
+torchvision==0.28.0+cu126
+
+# --- OCR & Deep Learning Frameworks ---
+paddleocr==2.7.3
+paddlepaddle==2.6.2
+transformers==5.14.1
+accelerate==1.14.0
+peft==0.20.0
+safetensors==0.8.0
+tokenizers==0.22.2
+huggingface-hub==1.26.0
+seqeval
+
+# --- Vision, Image & Document Processing ---
+opencv-contrib-python==4.6.0.66
+opencv-python==4.6.0.66
+pillow==12.3.0
+scikit-image==0.26.0
+imageio==2.37.4
+imgaug==0.4.0
+pdf2docx==0.5.13
+pymupdf==1.28.0
+python-docx==1.2.0
+openpyxl==3.1.5
+shapely==2.1.2
+pyclipper==1.4.0
+lmdb==2.3.0
+visualdl==2.5.3
+
+# --- Data Science & Scientific Computing ---
+numpy==1.26.4
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.17.1
+matplotlib==3.11.1
+sympy==1.14.0
+mpmath==1.3.0
+pyarrow==25.0.0
+datasets==5.0.1
+evaluate==0.4.6
+
+# --- Utilities & Web/API ---
+requests==2.34.2
+httpx==0.28.1
+aiohttp==3.14.3
+flask==3.1.3
+beautifulsoup4==4.15.0
+lxml==6.1.1
+tqdm==4.70.0
+rich==15.0.0
+click==8.4.2
+typer==0.27.0
+pyyaml==6.0.3
+pydantic
+typing-extensions==4.16.0
+
+# --- Jupyter / VS Code Interactive ---
+ipykernel==7.3.0
+ipython==9.15.0
+jupyterlab==4.6.2
+notebook==7.6.1
