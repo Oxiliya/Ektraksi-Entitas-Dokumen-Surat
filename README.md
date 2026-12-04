@@ -1,7 +1,5 @@
 # Ekstraksi Entitas Dokumen Surat Menggunakan LayoutLMv3
 
-## Deskripsi Proyek
-
 Proyek ini merupakan implementasi Machine Learning menggunakan LayoutLMv3 untuk melakukan ekstraksi informasi penting (*Key Information Extraction*) pada citra dokumen surat berbahasa Indonesia.
 
 Model memanfaatkan informasi teks, visual, dan tata letak dokumen untuk mengidentifikasi lima entitas utama:
