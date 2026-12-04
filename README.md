@@ -297,9 +297,3 @@ Panduan lengkap instalasi, konfigurasi database, dan menjalankan website dapat d
 
 - Repository Aplikasi SIPS:
   https://github.com/Billy-AR/Project-Sips-Deluxe-Edition
-
-## Pengembang
-
-Muhammad Lutfi Nurhakim
-
-Pengembangan Machine Learning dan pelatihan model LayoutLMv3 sebagai komponen fitur Scan Otomatis pada Sistem Informasi Pengarsipan Surat (SIPS).
